@@ -2,9 +2,10 @@
 
 ## Cloud
 
-Google Cloud
-Cloud storage for structured and unstructured data
-Cloud hosting
+* Google Cloud
+* Cloud storage for structured and unstructured data
+* Cloud hosting
+* FaaS
 
 ## Frontend
 
