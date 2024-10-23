@@ -9,4 +9,7 @@
 
 ## Frontend
 
-React, Typescript, Node.js
+* React
+* Typescript
+* Node.js
+* Chakra UI
