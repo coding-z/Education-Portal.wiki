@@ -2,10 +2,14 @@
 
 ## Cloud
 
-* Google Cloud
+* Google Cloud / Supabase
 * Cloud storage for structured and unstructured data
 * Cloud hosting
 * FaaS
+
+## Database
+
+* Relational PostgreSQL
 
 ## Frontend
 
